@@ -2,100 +2,100 @@ about:
   description: "CloudFormation Linter"
   license: MIT-0
   homepage: 
-  head: b8430f3
+  head: 2180db7
   archived: false
   latestVersion: "v1.61.0"
   latestRelease: "v1.61.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:33:08Z
+  collectedAt: 2026-12-02T22:16:24Z
 timeline:
   created: 2018-04-10
-  lastCommit: 2026-11-27
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-19
   lastRelease: 2026-11-19
   lastPrerelease: 
 popularity:
-  star: 2644
+  star: 2645
   watcher: 41
-  fork: 673
+  fork: 675
   release: 484
   contributor: 205
-  pullRequest: 3362
-  issue: 1680
+  pullRequest: 3365
+  issue: 1683
 language:
-  Python: 3617866
+  Python: 3622630
   Shell: 7662
   Dockerfile: 160
-totalBytes: 3625688
+totalBytes: 3630452
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 3
-    mergedPR: 32
-    openPR: 25
+    mergedPR: 31
+    openPR: 28
     closedIssue: 18
-    openIssue: 18
-    commit: 31
+    openIssue: 21
+    commit: 32
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 6
-    mergedPR: 130
-    openPR: 58
-    closedIssue: 99
-    openIssue: 47
-    commit: 132
+    mergedPR: 131
+    openPR: 59
+    closedIssue: 101
+    openIssue: 48
+    commit: 133
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 11
-    mergedPR: 163
-    openPR: 61
-    closedIssue: 114
-    openIssue: 49
-    commit: 165
+    mergedPR: 162
+    openPR: 63
+    closedIssue: 112
+    openIssue: 50
+    commit: 166
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 22
-    mergedPR: 242
-    openPR: 64
-    closedIssue: 149
-    openIssue: 54
-    commit: 244
+    mergedPR: 243
+    openPR: 66
+    closedIssue: 151
+    openIssue: 55
+    commit: 245
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 46
-    mergedPR: 407
-    openPR: 66
-    closedIssue: 194
-    openIssue: 57
-    commit: 401
+    mergedPR: 408
+    openPR: 68
+    closedIssue: 196
+    openIssue: 58
+    commit: 402
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 680
-    openPR: 66
+    mergedPR: 676
+    openPR: 68
     closedIssue: 335
-    openIssue: 68
-    commit: 681
+    openIssue: 69
+    commit: 682
 total:
   release: 484
-  mergedPR: 3091
-  openPR: 68
-  closedIssue: 1568
-  openIssue: 112
-  commit: 3601
+  mergedPR: 3092
+  openPR: 70
+  closedIssue: 1570
+  openIssue: 113
+  commit: 3602
 ---
 path: /home/runner/.x-repo/github.com/aws-cloudformation/cfn-lint
-collectedAt: 2026-12-01T18:35:20Z
+collectedAt: 2026-12-02T22:18:26Z
 loc:
   Json:
-    code: 525130
+    code: 525152
     comments: 0
     blanks: 36
     files: 359
   Python:
-    code: 94538
-    comments: 2192
-    blanks: 11956
+    code: 94656
+    comments: 2194
+    blanks: 11959
     files: 1097
   Yaml:
     code: 18184
@@ -138,9 +138,9 @@ loc:
     blanks: 1
     files: 30
 total:
-  code: 638672
-  comments: 7479
-  blanks: 13676
+  code: 638812
+  comments: 7481
+  blanks: 13679
   files: 1757
 ---
 
