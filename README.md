@@ -14,12 +14,12 @@ x install cfn-lint
 
 ## Code insight
 
-Total: **638,378** lines of code across **1709** files in the top 5 languages.
+Total: **638,649** lines of code across **1711** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 525,152 | 0 | 36 | 359 |
-| Python | 94,656 | 2,194 | 11,959 | 1097 |
+| Json | 525,094 | 0 | 36 | 359 |
+| Python | 94,985 | 2,265 | 11,989 | 1099 |
 | Yaml | 18,184 | 447 | 460 | 250 |
 | Toml | 173 | 4 | 31 | 1 |
 | Svg | 107 | 1 | 0 | 2 |
@@ -32,27 +32,27 @@ Total: **638,378** lines of code across **1709** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.61.0` (2026-11-19)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,645 · **Forks**: 675 · **Open issues**: 1,683 · **Contributors**: 205
+- **Stars**: 2,645 · **Forks**: 675 · **Open issues**: 1,684 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 484 · **Merged PRs**: 3092 · **Open PRs**: 70 · **Closed issues**: 1570 · **Open issues**: 113 · **Commits**: 3602
+- **Releases**: 484 · **Merged PRs**: 3094 · **Open PRs**: 72 · **Closed issues**: 1577 · **Open issues**: 107 · **Commits**: 3604
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 31 | 28 | 18 | 21 | 32 |
-| last60d | 2026-10-03 | 6 | 131 | 59 | 101 | 48 | 133 |
-| 90d | 2026-09-03 | 11 | 162 | 63 | 112 | 50 | 166 |
-| last180d | 2026-06-05 | 22 | 243 | 66 | 151 | 55 | 245 |
-| 360d | 2025-12-07 | 46 | 408 | 68 | 196 | 58 | 402 |
-| last720d | 2024-12-12 | 100 | 676 | 68 | 335 | 69 | 682 |
+| 30d | 2026-11-04 | 3 | 28 | 29 | 20 | 18 | 34 |
+| last60d | 2026-10-05 | 6 | 133 | 61 | 105 | 46 | 135 |
+| 90d | 2026-09-05 | 11 | 164 | 65 | 115 | 47 | 168 |
+| last180d | 2026-06-07 | 22 | 245 | 68 | 156 | 52 | 247 |
+| 360d | 2025-12-09 | 46 | 406 | 70 | 201 | 54 | 404 |
+| last720d | 2024-12-14 | 100 | 677 | 70 | 341 | 63 | 677 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for cfn-lint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:18:45Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:42:54Z._
