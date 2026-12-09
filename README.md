@@ -14,13 +14,13 @@ x install cfn-lint
 
 ## Code insight
 
-Total: **666,034** lines of code across **1716** files in the top 5 languages.
+Total: **668,205** lines of code across **1725** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 551,317 | 0 | 36 | 359 |
-| Python | 96,112 | 2,344 | 12,145 | 1102 |
-| Yaml | 18,219 | 454 | 462 | 252 |
+| Json | 551,314 | 0 | 36 | 359 |
+| Python | 97,954 | 2,469 | 12,331 | 1107 |
+| Yaml | 18,551 | 454 | 462 | 256 |
 | Toml | 173 | 4 | 31 | 1 |
 | Svg | 107 | 1 | 0 | 2 |
 
@@ -31,36 +31,36 @@ Total: **666,034** lines of code across **1716** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.61.0` (2026-11-19)
+- **Latest**: `v1.62.0` (2026-12-08)
 - **Last commit**: 2026-12-08
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 2,646 · **Forks**: 678 · **Open issues**: 1,690 · **Contributors**: 205
+- **Stars**: 2,646 · **Forks**: 682 · **Open issues**: 1,691 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 484 · **Merged PRs**: 3110 · **Open PRs**: 71 · **Closed issues**: 1588 · **Open issues**: 102 · **Commits**: 3620
+- **Releases**: 485 · **Merged PRs**: 3121 · **Open PRs**: 65 · **Closed issues**: 1597 · **Open issues**: 94 · **Commits**: 3631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 39 | 28 | 25 | 15 | 47 |
-| last60d | 2026-10-09 | 5 | 145 | 60 | 112 | 41 | 151 |
-| 90d | 2026-09-09 | 10 | 171 | 63 | 122 | 42 | 167 |
-| last180d | 2026-06-11 | 22 | 259 | 67 | 167 | 47 | 257 |
-| 360d | 2025-12-13 | 45 | 420 | 69 | 212 | 49 | 415 |
-| last720d | 2024-12-18 | 100 | 690 | 69 | 350 | 58 | 691 |
+| 30d | 2026-11-09 | 3 | 42 | 28 | 26 | 12 | 58 |
+| last60d | 2026-10-10 | 6 | 156 | 54 | 121 | 33 | 162 |
+| 90d | 2026-09-10 | 10 | 175 | 57 | 130 | 34 | 178 |
+| last180d | 2026-06-12 | 23 | 268 | 61 | 176 | 39 | 268 |
+| 360d | 2025-12-14 | 46 | 431 | 63 | 221 | 41 | 426 |
+| last720d | 2024-12-19 | 100 | 701 | 63 | 358 | 50 | 702 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cfn_lint-1.61.0.tar.gz](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.61.0/cfn_lint-1.61.0.tar.gz) | 5.0 MiB | `native/unknown` |
-| [schemas-cfnlint.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.61.0/schemas-cfnlint.zip) | 3.4 MiB | `other` |
-| [schemas-draft7.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.61.0/schemas-draft7.zip) | 3.4 MiB | `other` |
+| [cfn_lint-1.62.0.tar.gz](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.62.0/cfn_lint-1.62.0.tar.gz) | 5.1 MiB | `native/unknown` |
+| [schemas-cfnlint.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.62.0/schemas-cfnlint.zip) | 3.5 MiB | `other` |
+| [schemas-draft7.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.62.0/schemas-draft7.zip) | 3.5 MiB | `other` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for cfn-lint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:21:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:53:54Z._
