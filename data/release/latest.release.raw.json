@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3658400,
       "digest": "sha256:b17b091981a33d84416d65b59f324074c248c9be2cd5060ab95fe8997243f284",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-08T16:19:48Z",
       "updated_at": "2026-12-08T16:19:48Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.62.0/schemas-cfnlint.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3657469,
       "digest": "sha256:f9f6fcb90a9ad022209c273fd7f7cc7f45cf99941c7c1dad65c057dc886cbce9",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-08T16:19:48Z",
       "updated_at": "2026-12-08T16:19:48Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.62.0/schemas-draft7.zip"
