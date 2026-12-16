@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5452135,
       "digest": "sha256:3e3d1b0b5c9a1553398e60ca86da1ad5c16444f1927a325838a1a15cac16b39e",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-10T20:57:05Z",
       "updated_at": "2026-12-10T20:57:06Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.63.0/cfn_lint-1.63.0.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3687314,
       "digest": "sha256:bdd5c192ffd0cebfed5a2c84a747db3addd0de4a6bf3d87b9b70f0ee4baf3b76",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-10T20:53:17Z",
       "updated_at": "2026-12-10T20:53:17Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.63.0/schemas-draft7.zip"
