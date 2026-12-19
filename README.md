@@ -32,7 +32,7 @@ Total: **678,392** lines of code across **1747** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.64.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 3
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **678,392** lines of code across **1747** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 487 · **Merged PRs**: 3175 · **Open PRs**: 61 · **Closed issues**: 1631 · **Open issues**: 92 · **Commits**: 3685
+- **Releases**: 487 · **Merged PRs**: 3177 · **Open PRs**: 63 · **Closed issues**: 1631 · **Open issues**: 92 · **Commits**: 3687
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 83 | 27 | 51 | 15 | 107 |
-| last60d | 2026-10-19 | 8 | 199 | 46 | 134 | 29 | 207 |
-| 90d | 2026-09-19 | 10 | 220 | 53 | 162 | 32 | 223 |
-| last180d | 2026-06-21 | 24 | 318 | 57 | 208 | 37 | 316 |
-| 360d | 2025-12-23 | 46 | 478 | 59 | 254 | 39 | 477 |
-| last720d | 2024-12-28 | 100 | 755 | 59 | 390 | 48 | 756 |
+| 30d | 2026-11-19 | 4 | 82 | 28 | 50 | 14 | 109 |
+| last60d | 2026-10-20 | 8 | 193 | 48 | 133 | 28 | 209 |
+| 90d | 2026-09-20 | 10 | 222 | 55 | 162 | 32 | 225 |
+| last180d | 2026-06-22 | 24 | 317 | 59 | 208 | 37 | 318 |
+| 360d | 2025-12-24 | 46 | 480 | 61 | 254 | 39 | 479 |
+| last720d | 2024-12-29 | 100 | 757 | 61 | 389 | 48 | 758 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for cfn-lint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:04:57Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:43:56Z._
