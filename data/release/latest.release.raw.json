@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3716592,
       "digest": "sha256:4b03e80b716db674ce1e458a77383948f7eea0cf6a51f3125da4450ed1d4757f",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-17T22:21:41Z",
       "updated_at": "2026-12-17T22:21:42Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-cfnlint.zip"
