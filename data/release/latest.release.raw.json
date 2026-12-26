@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5510588,
       "digest": "sha256:1c49f688e1a890eaf85059abbe0ed06250a7271179e5d1a0a4c7aff654bf795f",
-      "download_count": 7,
+      "download_count": 12,
       "created_at": "2026-12-17T22:56:00Z",
       "updated_at": "2026-12-17T22:56:01Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/cfn_lint-1.64.0.tar.gz"
