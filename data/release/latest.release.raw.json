@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3715490,
       "digest": "sha256:fc7695d5698b8cc4a98409478cc090ed02a4b7acfc5a9c8e827a4926c083d2fe",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-17T22:21:41Z",
       "updated_at": "2026-12-17T22:21:42Z",
       "browser_download_url": "https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-draft7.zip"
