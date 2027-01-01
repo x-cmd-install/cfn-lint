@@ -1,31 +1,3 @@
-- repo: fedora_39
-  subrepo: release
-  srcname: cfn-lint
-  binnames:
-    - cfn-lint
-  visiblename: cfn-lint
-  version: 0.80.2
-  origversion: 0.80.2-1.fc39
-  status: legacy
-  summary: CloudFormation Linter
-  licenses:
-    - MIT-0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: cfn-lint
-  binnames:
-    - cfn-lint
-  visiblename: cfn-lint
-  version: 0.87.9
-  origversion: 0.87.9-2.fc39
-  status: outdated
-  summary: CloudFormation Linter
-  licenses:
-    - MIT-0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: cfn-lint
@@ -129,7 +101,7 @@
 - repo: homebrew
   srcname: cfn-lint
   visiblename: cfn-lint
-  version: 1.61.0
+  version: 1.64.0
   origversion: null
   status: newest
   summary: Validate CloudFormation templates against the CloudFormation spec
