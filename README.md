@@ -14,13 +14,13 @@ x install cfn-lint
 
 ## Code insight
 
-Total: **689,853** lines of code across **1831** files in the top 5 languages.
+Total: **692,529** lines of code across **1843** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 558,506 | 0 | 36 | 368 |
-| Python | 110,289 | 3,001 | 13,602 | 1164 |
-| Yaml | 20,671 | 478 | 472 | 296 |
+| Json | 559,468 | 0 | 36 | 369 |
+| Python | 111,931 | 3,041 | 13,812 | 1172 |
+| Yaml | 20,743 | 482 | 472 | 299 |
 | Toml | 173 | 4 | 31 | 1 |
 | Svg | 107 | 1 | 0 | 2 |
 
@@ -37,22 +37,22 @@ Total: **689,853** lines of code across **1831** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,648 · **Forks**: 704 · **Open issues**: 1,745 · **Contributors**: 229
+- **Stars**: 2,651 · **Forks**: 706 · **Open issues**: 1,745 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 487 · **Merged PRs**: 3248 · **Open PRs**: 60 · **Closed issues**: 1666 · **Open issues**: 79 · **Commits**: 3758
+- **Releases**: 487 · **Merged PRs**: 3256 · **Open PRs**: 59 · **Closed issues**: 1667 · **Open issues**: 78 · **Commits**: 3766
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 108 | 43 | 52 | 14 | 154 |
-| last60d | 2026-11-01 | 6 | 162 | 45 | 86 | 16 | 196 |
-| 90d | 2026-10-02 | 9 | 284 | 54 | 189 | 23 | 290 |
-| last180d | 2026-07-04 | 22 | 382 | 57 | 236 | 26 | 379 |
-| 360d | 2026-01-05 | 46 | 549 | 59 | 288 | 27 | 547 |
-| last720d | 2025-01-10 | 100 | 817 | 59 | 417 | 36 | 819 |
+| 30d | 2026-12-02 | 3 | 115 | 43 | 50 | 13 | 162 |
+| last60d | 2026-11-02 | 6 | 169 | 45 | 86 | 16 | 204 |
+| 90d | 2026-10-03 | 9 | 292 | 53 | 189 | 23 | 298 |
+| last180d | 2026-07-05 | 22 | 390 | 57 | 236 | 25 | 387 |
+| 360d | 2026-01-06 | 45 | 556 | 58 | 287 | 27 | 555 |
+| last720d | 2025-01-11 | 100 | 825 | 58 | 418 | 35 | 827 |
 
 ## Release assets
 
@@ -61,6 +61,14 @@ Total: **689,853** lines of code across **1831** files in the top 5 languages.
 | [cfn_lint-1.64.0.tar.gz](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/cfn_lint-1.64.0.tar.gz) | 5.3 MiB | `native/unknown` |
 | [schemas-cfnlint.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-cfnlint.zip) | 3.5 MiB | `other` |
 | [schemas-draft7.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-draft7.zip) | 3.5 MiB | `other` |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/cfn-lint). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.64.0` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +79,4 @@ Install metadata for cfn-lint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:35Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:49Z._
