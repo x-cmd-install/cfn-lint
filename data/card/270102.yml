@@ -1,0 +1,147 @@
+about:
+  description: "CloudFormation Linter"
+  license: MIT-0
+  homepage: 
+  head: 32528a6
+  archived: false
+  latestVersion: "v1.64.0"
+  latestRelease: "v1.64.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:10:53Z
+timeline:
+  created: 2018-04-10
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 2652
+  watcher: 40
+  fork: 712
+  release: 487
+  contributor: 230
+  pullRequest: 3543
+  issue: 1751
+language:
+  Python: 4331714
+  Shell: 7778
+  Dockerfile: 160
+totalBytes: 4339652
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 111
+    openPR: 55
+    closedIssue: 48
+    openIssue: 19
+    commit: 162
+  last60d:
+    since: 2026-11-03
+    release: 6
+    mergedPR: 166
+    openPR: 57
+    closedIssue: 84
+    openIssue: 22
+    commit: 204
+  last90d:
+    since: 2026-10-04
+    release: 9
+    mergedPR: 292
+    openPR: 65
+    closedIssue: 189
+    openIssue: 29
+    commit: 298
+  last180d:
+    since: 2026-07-06
+    release: 22
+    mergedPR: 387
+    openPR: 69
+    closedIssue: 235
+    openIssue: 31
+    commit: 387
+  last360d:
+    since: 2026-01-07
+    release: 45
+    mergedPR: 556
+    openPR: 70
+    closedIssue: 287
+    openIssue: 33
+    commit: 555
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 825
+    openPR: 70
+    closedIssue: 418
+    openIssue: 41
+    commit: 827
+total:
+  release: 487
+  mergedPR: 3256
+  openPR: 71
+  closedIssue: 1667
+  openIssue: 84
+  commit: 3766
+---
+path: /home/runner/.x-repo/github.com/aws-cloudformation/cfn-lint
+collectedAt: 2027-01-02T07:12:46Z
+loc:
+  Json:
+    code: 559468
+    comments: 0
+    blanks: 36
+    files: 369
+  Python:
+    code: 111931
+    comments: 3041
+    blanks: 13812
+    files: 1172
+  Yaml:
+    code: 20743
+    comments: 482
+    blanks: 472
+    files: 299
+  Toml:
+    code: 173
+    comments: 4
+    blanks: 31
+    files: 1
+  Svg:
+    code: 107
+    comments: 1
+    blanks: 0
+    files: 2
+  Sh:
+    code: 100
+    comments: 25
+    blanks: 25
+    files: 1
+  Dockerfile:
+    code: 5
+    comments: 0
+    blanks: 2
+    files: 1
+  Autoconf:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4877
+    blanks: 1155
+    files: 15
+  Text:
+    code: 0
+    comments: 70
+    blanks: 1
+    files: 30
+total:
+  code: 692966
+  comments: 8519
+  blanks: 15564
+  files: 1891
+---
+
+---
