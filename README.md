@@ -37,22 +37,22 @@ Total: **692,529** lines of code across **1843** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,651 · **Forks**: 706 · **Open issues**: 1,745 · **Contributors**: 230
+- **Stars**: 2,652 · **Forks**: 712 · **Open issues**: 1,751 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 487 · **Merged PRs**: 3256 · **Open PRs**: 59 · **Closed issues**: 1667 · **Open issues**: 78 · **Commits**: 3766
+- **Releases**: 487 · **Merged PRs**: 3256 · **Open PRs**: 71 · **Closed issues**: 1667 · **Open issues**: 84 · **Commits**: 3766
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 115 | 43 | 50 | 13 | 162 |
-| last60d | 2026-11-02 | 6 | 169 | 45 | 86 | 16 | 204 |
-| 90d | 2026-10-03 | 9 | 292 | 53 | 189 | 23 | 298 |
-| last180d | 2026-07-05 | 22 | 390 | 57 | 236 | 25 | 387 |
-| 360d | 2026-01-06 | 45 | 556 | 58 | 287 | 27 | 555 |
-| last720d | 2025-01-11 | 100 | 825 | 58 | 418 | 35 | 827 |
+| 30d | 2026-12-03 | 3 | 111 | 55 | 48 | 19 | 162 |
+| last60d | 2026-11-03 | 6 | 166 | 57 | 84 | 22 | 204 |
+| 90d | 2026-10-04 | 9 | 292 | 65 | 189 | 29 | 298 |
+| last180d | 2026-07-06 | 22 | 387 | 69 | 235 | 31 | 387 |
+| 360d | 2026-01-07 | 45 | 556 | 70 | 287 | 33 | 555 |
+| last720d | 2025-01-12 | 100 | 825 | 70 | 418 | 41 | 827 |
 
 ## Release assets
 
@@ -61,14 +61,6 @@ Total: **692,529** lines of code across **1843** files in the top 5 languages.
 | [cfn_lint-1.64.0.tar.gz](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/cfn_lint-1.64.0.tar.gz) | 5.3 MiB | `native/unknown` |
 | [schemas-cfnlint.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-cfnlint.zip) | 3.5 MiB | `other` |
 | [schemas-draft7.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-draft7.zip) | 3.5 MiB | `other` |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/cfn-lint). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.64.0` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +71,4 @@ Install metadata for cfn-lint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:49Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:13:05Z._

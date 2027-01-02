@@ -37,22 +37,22 @@ x install cfn-lint
 
 ## 流行度
 
-- **Star**: 2,651 · **Fork**: 706 · **开放 issue**: 1,745 · **贡献者**: 230
+- **Star**: 2,652 · **Fork**: 712 · **开放 issue**: 1,751 · **贡献者**: 230
 
 ## 累计统计
 
-- **发布数**: 487 · **已合并 PR**: 3256 · **开放 PR**: 59 · **已关闭 issue**: 1667 · **开放 issue**: 78 · **提交数**: 3766
+- **发布数**: 487 · **已合并 PR**: 3256 · **开放 PR**: 71 · **已关闭 issue**: 1667 · **开放 issue**: 84 · **提交数**: 3766
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 115 | 43 | 50 | 13 | 162 |
-| last60d | 2026-11-02 | 6 | 169 | 45 | 86 | 16 | 204 |
-| 90d | 2026-10-03 | 9 | 292 | 53 | 189 | 23 | 298 |
-| last180d | 2026-07-05 | 22 | 390 | 57 | 236 | 25 | 387 |
-| 360d | 2026-01-06 | 45 | 556 | 58 | 287 | 27 | 555 |
-| last720d | 2025-01-11 | 100 | 825 | 58 | 418 | 35 | 827 |
+| 30d | 2026-12-03 | 3 | 111 | 55 | 48 | 19 | 162 |
+| last60d | 2026-11-03 | 6 | 166 | 57 | 84 | 22 | 204 |
+| 90d | 2026-10-04 | 9 | 292 | 65 | 189 | 29 | 298 |
+| last180d | 2026-07-06 | 22 | 387 | 69 | 235 | 31 | 387 |
+| 360d | 2026-01-07 | 45 | 556 | 70 | 287 | 33 | 555 |
+| last720d | 2025-01-12 | 100 | 825 | 70 | 418 | 41 | 827 |
 
 ## Release 资产
 
@@ -61,14 +61,6 @@ x install cfn-lint
 | [cfn_lint-1.64.0.tar.gz](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/cfn_lint-1.64.0.tar.gz) | 5.3 MiB | `native/unknown` |
 | [schemas-cfnlint.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-cfnlint.zip) | 3.5 MiB | `other` |
 | [schemas-draft7.zip](https://github.com/aws-cloudformation/cfn-lint/releases/download/v1.64.0/schemas-draft7.zip) | 3.5 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cfn-lint) 上共有 **8** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.64.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -79,4 +71,4 @@ cfn-lint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:51:49Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:13:06Z._
